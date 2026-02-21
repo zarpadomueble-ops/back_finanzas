@@ -124,3 +124,5 @@ El frontend debe:
 - Lockout temporal por `IP + usuario` tras `N` fallos
 - `helmet` habilitado
 - Logs mínimos de intentos fallidos (sin contraseña)
+
+aca puedo escribir cualquier cosa
